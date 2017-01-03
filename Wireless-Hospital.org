@@ -7,3 +7,5 @@ Controlling the hospital’s lights, camera, locks, temperature, secure alarm sy
 Get information about all the hospital’s connected accessories in one place.
 
 Technology: Apple's HealthKit, ResearchKit, CareKit, HomeKit, CarPlay, Android Things, Google Fit SDK, Android Auto.
+
+[[http://itelematics.com/wp-content/uploads/2017/01/Wireless-Hospital.png]]
