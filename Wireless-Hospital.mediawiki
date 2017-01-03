@@ -1,0 +1,10 @@
+Welcome to the Wireless Hospital.
+
+‘Wireless Hospital’ is a smart hospital solution using the Internet of Things to monitor, control and get information about all the connected accessories in the hospital.
+
+Controlling the hospital’s lights, camera, locks, temperature, secure alarm systems and energy management are a few uses of Wireless Hospital.
+
+Get information about all your hospital’s connected accessories in one place.
+
+Apple Technology: HealthKit, ResearchKit, CareKit, HomeKit, CarPlay 
+Google Technology: Android Things, Google Fit SDK
