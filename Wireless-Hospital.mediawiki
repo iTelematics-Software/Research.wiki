@@ -7,5 +7,4 @@ Controlling the hospital’s lights, camera, locks, temperature, secure alarm sy
 Get information about all your hospital’s connected accessories in one place.
 
 Apple Technology: HealthKit, ResearchKit, CareKit, HomeKit, CarPlay.
- 
 Google Technology: Android Things, Google Fit SDK
