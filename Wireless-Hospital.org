@@ -10,6 +10,6 @@ Get information about all the hospital’s connected accessories in one place.
 
 *Google Technology*: Android Things, Google Fit SDK, Android Auto 
 
-[[https://itunes.apple.com/us/app/wireless-hospital/id1053301909?ls=1&mt=8][*AppStore Link*: https://itunes.apple.com/us/app/wireless-hospital/id1053301909?ls=1&mt=8]]
+*AppStore Link:*[[https://itunes.apple.com/us/app/wireless-hospital/id1053301909?ls=1&mt=8][ https://itunes.apple.com/us/app/wireless-hospital/id1053301909?ls=1&mt=8]]
 
 [[http://itelematics.com/wp-content/uploads/2017/01/Wireless-Hospital.png]]
