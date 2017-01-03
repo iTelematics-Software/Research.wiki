@@ -4,6 +4,6 @@ Welcome to the Wireless Hospital.
 
 Controlling the hospital’s lights, camera, locks, temperature, secure alarm systems and energy management are a few uses of Wireless Hospital.
 
-Get information about all your hospital’s connected accessories in one place.
+Get information about all the hospital’s connected accessories in one place.
 
 Technology: Apple's HealthKit, ResearchKit, CareKit, HomeKit, CarPlay, Android Things, Google Fit SDK, Android Auto.
